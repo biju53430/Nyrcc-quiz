@@ -1,0 +1,74 @@
+.stopwatch-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #0f766e 100%);
+  padding: 2rem 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.stopwatch-card {
+  border: none;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 24px 60px rgba(2, 6, 23, 0.35);
+  overflow: hidden;
+}
+
+.stopwatch-card-header {
+  background: linear-gradient(120deg, #0f766e 0%, #0d9488 100%);
+  color: #ffffff;
+  padding: 1.4rem 1.75rem;
+}
+
+.stopwatch-display-box {
+  background: #f8fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 1.75rem 1rem;
+  transition: all 0.25s ease;
+}
+
+.stopwatch-display-box.active {
+  background: #f0fdfa;
+  border-color: #14b8a6;
+}
+
+.stopwatch-display-box.completed {
+  background: #eff6ff;
+  border-color: #2563eb;
+}
+
+.stopwatch-clock {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #0f172a;
+}
+
+.btn-start {
+  background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 0.7rem 1.5rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-start:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(13, 148, 136, 0.35);
+  color: #ffffff;
+}
+
+.btn-start:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+@media (max-width: 576px) {
+  .stopwatch-clock {
+    font-size: 2.5rem;
+  }
+}
