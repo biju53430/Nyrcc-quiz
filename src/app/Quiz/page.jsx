@@ -1233,9 +1233,7 @@ export default function QuizArenaPage() {
           </Link>
 
           <div className="d-flex align-items-center gap-2">
-            <button onClick={handleResetBoard} className={`btn btn-sm ${styles.btnOutlineCrimson}`}>
-              Reset Board
-            </button>
+           
             <Link href="/" className={`btn btn-sm ${styles.btnCrimson}`}>
               ← Home
             </Link>

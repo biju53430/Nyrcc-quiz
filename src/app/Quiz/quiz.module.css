@@ -71,7 +71,7 @@
 .numberTile {
   width: 100%;
   aspect-ratio: 1 / 1;
-  background: linear-gradient(155deg, #070575 0%, #36290f 100%);
+  background: linear-gradient(155deg, #a83636 0%, #4e0606 100%);
   border: 2px solid rgba(76, 170, 22, 0.35);
   border-radius: 20px;
   display: flex;
@@ -86,14 +86,14 @@
 .numberTile:hover {
   transform: translateY(-6px) scale(1.03);
   border-color: #ff1e42;
-  box-shadow: 0 14px 32px rgba(220, 20, 60, 0.32);
+  box-shadow: 0 14px 32px rgba(219, 214, 214, 0.993);
 }
 
 .tileCategoryLabel {
   font-size: 0.65rem;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: #ff4d67;
+  color: #e2dfe9;
   font-weight: 700;
 }
 
@@ -109,7 +109,7 @@
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 1px;
-  color: #9e9194;
+  color: #e9e1e3;
 }
 
 /* Completed Tile States */
