@@ -177,43 +177,63 @@ function QuestionTimer() {
   );
 }
 
-// 14-Category Direct Question & Answer Bank (No Multiple Choice Options)
+// Question & Answer Bank
 const QUIZ_DATA = {
   Redcross: [
-    {
+   {
       id: 1,
-      question: 'Which country won the first-ever FIFA World Cup held in 1930?',
-      answer: 'Uruguay',
-      explanation: 'Uruguay defeated Argentina 4–2 in the 1930 final in Montevideo.',
+      question: 'What happens when incompatible blood group is given to one person?',
+      answer: 'Intravenous clumping',
     },
     {
       id: 2,
-      question: 'How many players are on the court per team in a standard volleyball match?',
-      answer: '6 players',
-      explanation: 'Each team fields 6 active players on the court.',
+      question: 'What is the life span of a typical human red blood cell? (days)',
+      answer: '120 days',
     },
     {
       id: 3,
-      question: 'Who holds the record for the fastest century in One Day International (ODI) cricket?',
-      answer: 'AB de Villiers (31 balls)',
-      explanation: 'Scored against West Indies in 2015.',
+      question: 'What is the standard eligible age range for donating blood in Nepal?',
+      answer: '18 to 60 years',
     },
     {
       id: 4,
-      question: 'In which sport is the term "Love" used to represent a score of zero?',
-      answer: 'Tennis',
-      explanation: 'In tennis scoring, 0 points is announced as "Love".',
+      question:
+        'How many months must a healthy donor wait after donating whole blood before they can donate again in Nepal?',
+      answer: '3 months (90 days)',
     },
     {
       id: 5,
-      question: 'Which city hosted the 2024 Summer Olympic Games?',
-      answer: 'Paris, France',
+      question: 'When was blood donation started in Nepal?',
+      answer: '2023 BS',
     },
     {
       id: 6,
-      question: 'What is the national sport of Nepal?',
-      answer: 'Volleyball',
-      explanation: 'Officially declared the national sport of Nepal in 2017.',
+      question:
+        'On which date is World Blood Donor Day celebrated globally every year to raise awareness about safe blood donation?',
+      answer: 'June 14',
+    },
+    {
+      id: 7,
+      question:
+        'If a person gets a new tattoo or body piercing, how long must they generally wait before they are eligible to donate blood in Nepal?',
+      answer: '6 months',
+    },
+    {
+      id: 8,
+      question:
+        "Which famous Nepali actor and comedian, popular for playing the character 'Hari Bahadur', is also a well-known brand ambassador for voluntary blood donation in Nepal?",
+      answer: 'Haribansha Acharya',
+    },
+    {
+      id: 9,
+      question:
+        'What is the title of the 1862 book written by Henry Dunant that inspired the creation of the Red Cross and Geneva Conventions?',
+      answer: 'A Memory of Solferino',
+    },
+    {
+      id: 10,
+      question: 'What is the famous English motto of Nepal Red Cross Society?',
+      answer: 'Where there is suffering, there is Red Cross',
     },
   ],
   History: [
@@ -306,7 +326,8 @@ const QUIZ_DATA = {
     },
     {
       id: 8,
-      question: 'What is the term given to the combined landmass of Europe and Asia that forms the longest landmass of earth?',
+      question:
+        'What is the term given to the combined landmass of Europe and Asia that forms the longest landmass of earth?',
       answer: 'Eurasia',
     },
     {
@@ -348,7 +369,8 @@ const QUIZ_DATA = {
     },
     {
       id: 6,
-      question: 'Which NASA crewed mission successfully completed a lunar flyby in April 2026, carrying astronauts around the moon for the first time in over 50 years?',
+      question:
+        'Which NASA crewed mission successfully completed a lunar flyby in April 2026, carrying astronauts around the moon for the first time in over 50 years?',
       answer: 'Artemis II',
     },
     {
@@ -358,7 +380,8 @@ const QUIZ_DATA = {
     },
     {
       id: 8,
-      question: 'Which scientist is known as the "wizard of Menlo Park" and held over 1093 U.S patents including the...',
+      question:
+        'Which scientist is known as the "wizard of Menlo Park" and held over 1093 U.S patents including the...',
       answer: 'Thomas Alva Edison',
     },
     {
@@ -405,7 +428,8 @@ const QUIZ_DATA = {
     },
     {
       id: 7,
-      question: 'What is the name of Trophy awarded to the winner of Test cricket series played between Australia and England?',
+      question:
+        'What is the name of Trophy awarded to the winner of Test cricket series played between Australia and England?',
       answer: 'The Ashes',
     },
     {
@@ -524,7 +548,8 @@ const QUIZ_DATA = {
     },
     {
       id: 10,
-      question: "Which 81-year old British author became the oldest winner in history and the 1st science-fiction writer to win 2026 Booker prize for his novel 'The End of Everything'?",
+      question:
+        "Which 81-year old British author became the oldest winner in history and the 1st science-fiction writer to win 2026 Booker prize for his novel 'The End of Everything'?",
       answer: 'M. John Harrison',
     },
   ],
@@ -551,7 +576,8 @@ const QUIZ_DATA = {
     },
     {
       id: 5,
-      question: 'You are running a race and you overtake the person in 2nd place. What position are you in now?',
+      question:
+        'You are running a race and you overtake the person in 2nd place. What position are you in now?',
       answer: '2nd place',
     },
     {
@@ -576,25 +602,25 @@ const QUIZ_DATA = {
     },
     {
       id: 10,
-      question: 'A man walks 5km south, turns left and walks 3km, then turns left again and walks 5km. Which direction is he facing now and how far is he from his starting point?',
+      question:
+        'A man walks 5km south, turns left and walks 3km, then turns left again and walks 5km. Which direction is he facing now and how far is he from his starting point?',
       answer: 'North, 3km East',
     },
   ],
   'Audio & Visual': [
-   
     {
       id: 1,
       question: 'Identify the speaker in this 10-second speech clip.',
       imageUrl: '',
-      audioUrl: '/audio/q1-hitler-speech.mp3', // Add 10s speech clip
+      audioUrl: '/audio/nelson.mp3',
       videoUrl: '',
-      answer: 'Adolf Hitler',
+      answer: 'Nelson Mandela',
     },
     {
       id: 2,
       question: 'Identify the national anthem of which country is being played.',
       imageUrl: '',
-      audioUrl: '/audio/q2-japan-anthem.mp3', // Japanese national anthem audio
+      audioUrl: '/audio/japan.mp3',
       videoUrl: '',
       answer: 'Japan',
     },
@@ -602,30 +628,30 @@ const QUIZ_DATA = {
       id: 3,
       question: 'Identify the traditional musical instrument being played.',
       imageUrl: '',
-      audioUrl: '/audio/q3-sarangi.mp3', // Sarangi audio clip
+      audioUrl: '/audio/sarangi.mp3',
       videoUrl: '',
       answer: 'Sarangi',
     },
     {
       id: 4,
-      question: 'Name the singer of this song ("बातुलो जुन" / Batulo Jun).',
+      question: 'Name the singer of this song.',
       imageUrl: '',
-      audioUrl: '/audio/q4-batulo-jun.mp3', // Song clip
+      audioUrl: '/audio/batulo.mp3',
       videoUrl: '',
-      answer: 'Bhuwan KC, S.D. Yogi & Sonu Sunar',
+      answer: 'Bruno Mars',
     },
     {
       id: 5,
       question: 'Identify the well-known sports presenters of NPL 2026 shown in this video.',
-      imageUrl: '',
+      imageUrl: '/image/andro.png',
       audioUrl: '',
-      videoUrl: '/video/q5-npl-presenters.mp4', // Video clip
+      videoUrl: '',
       answer: 'Yesha Sagar & Andrew Leonard',
     },
     {
       id: 6,
       question: 'Name this world-famous cricket venue.',
-      imageUrl: '/images/q6-lords.jpg', // Photo clue
+      imageUrl: '/image/stad.png',
       audioUrl: '',
       videoUrl: '',
       answer: "Lord's Cricket Ground",
@@ -633,7 +659,7 @@ const QUIZ_DATA = {
     {
       id: 7,
       question: 'Identify this personality, who was appointed as the 34th IGP of Nepal.',
-      imageUrl: '/images/q7-igp-nepal.jpg', // Photo clue
+      imageUrl: '/image/monoj.png',
       audioUrl: '',
       videoUrl: '',
       answer: 'Dr. Manoj Kumar KC',
@@ -641,30 +667,28 @@ const QUIZ_DATA = {
     {
       id: 8,
       question: 'Who is this historical figure?',
-      imageUrl: '/images/q8-mlk.jpg', // Photo clue
+      imageUrl: '/image/martin.png',
       audioUrl: '',
       videoUrl: '',
       answer: 'Martin Luther King Jr.',
     },
     {
       id: 9,
-      question:
-        "Shown in this recent wedding video is Nepal's Home Minister Sudan Gurung. In which village and district of Nepal did this traditional Gurung wedding ceremony take place?",
+      question: 'Name the singer of this song.',
       imageUrl: '',
-      audioUrl: '',
-      videoUrl: '/video/q9-gurung-wedding.mp4', // Video clue
-      answer: 'Laprak, Gorkha (Pusudanda)',
+      audioUrl: '/audio/bahun.mp3',
+      videoUrl: '',
+      answer: 'Khem Century and Deepika Bayambu magar',
     },
     {
       id: 10,
       question: 'Identify which country this flag belongs to.',
-      imageUrl: '/images/q10-vatican-flag.jpg', // Flag photo clue
+      imageUrl: '/image/flag.png',
       audioUrl: '',
       videoUrl: '',
       answer: 'Vatican City',
     },
   ],
-  
   'Current Affairs': [
     {
       id: 1,
@@ -673,12 +697,14 @@ const QUIZ_DATA = {
     },
     {
       id: 2,
-      question: "Who became the youngest Formula 1 world driver's champion in history in 2026 at age of 20?",
+      question:
+        "Who became the youngest Formula 1 world driver's champion in history in 2026 at age of 20?",
       answer: 'Kimi Antonelli (Mercedes)',
     },
     {
       id: 3,
-      question: "On which exact date did Prime Minister Balendra Shah deliver Nepal's national statement at the 81st UN General Assembly in New York?",
+      question:
+        "On which exact date did Prime Minister Balendra Shah deliver Nepal's national statement at the 81st UN General Assembly in New York?",
       answer: 'Sept 24, 2026',
     },
     {
@@ -688,7 +714,8 @@ const QUIZ_DATA = {
     },
     {
       id: 5,
-      question: 'On which dates were the 2026 United States midterm elections held & who won the control of both the US Senate & House of Representatives?',
+      question:
+        'On which dates were the 2026 United States midterm elections held & who won the control of both the US Senate & House of Representatives?',
       answer: 'November 3, 2026. The Democratic Party.',
     },
     {
@@ -703,12 +730,14 @@ const QUIZ_DATA = {
     },
     {
       id: 8,
-      question: 'Which film directed by Paul Thomas Anderson won Best Picture at the 98th Academy Awards?',
+      question:
+        'Which film directed by Paul Thomas Anderson won Best Picture at the 98th Academy Awards?',
       answer: 'One Battle After Another',
     },
     {
       id: 9,
-      question: 'Which 2026 Nepali blockbuster, directed by Dr. Kapil Rizal, crossed Rs. 26 crore at the domestic box office to become the second-highest grossing Nepali film of all time?',
+      question:
+        'Which 2026 Nepali blockbuster, directed by Dr. Kapil Rizal, crossed Rs. 26 crore at the domestic box office to become the second-highest grossing Nepali film of all time?',
       answer: 'Gauthali',
     },
     {
@@ -720,119 +749,292 @@ const QUIZ_DATA = {
   Gambling: [
     {
       id: 1,
-      question: "What is capital city of Malta?",
-      answer: "Valletta",
-      status: "verified",
+      question: 'What is capital city of Malta?',
+      answer: 'Valletta',
+      status: 'verified',
     },
     {
       id: 2,
-      question: "Where is Hyatung falls located?",
-      answer: "Tehrathum district",
-      status: "verified",
+      question: 'Where is Hyatung falls located?',
+      answer: 'Tehrathum district',
+      status: 'verified',
     },
     {
       id: 3,
       question:
-        "How many total seats did the Nepali Congress and CPN (UML) win respectively in the 2026 House of Representatives election?",
-      writtenAnswer: "Nepal Congress 18 / CPN UML 9 seats",
-      answer: "Nepali Congress: 38 seats, CPN (UML): 25 seats",
-      status: "updated",
-      note: "In the March 2026 general election, Nepali Congress won 38 seats and CPN (UML) won 25 seats.",
+        'How many total seats did the Nepali Congress and CPN (UML) win respectively in the 2026 House of Representatives election?',
+      writtenAnswer: 'Nepal Congress 18 / CPN UML 9 seats',
+      answer: 'Nepali Congress: 38 seats, CPN (UML): 25 seats',
+      status: 'updated',
+      note: 'In the March 2026 general election, Nepali Congress won 38 seats and CPN (UML) won 25 seats.',
     },
     {
       id: 4,
-      question: "Who is the Executive Chairman of FIFA?",
-      writtenAnswer: "Joseph Blatter",
-      answer: "Gianni Infantino (FIFA President)",
-      status: "updated",
+      question: 'Who is the Executive Chairman of FIFA?',
+      writtenAnswer: 'Joseph Blatter',
+      answer: 'Gianni Infantino (FIFA President)',
+      status: 'updated',
       note: "FIFA's head is titled President (currently Gianni Infantino), rather than Executive Chairman.",
     },
     {
       id: 5,
       question:
         "In Nepal's 2026 House of Representative general election who secured the highest number of individual votes nationwide, and from which constituency?",
-      answer: "Balendra Shah (Balen Shah), Jhapa-5",
-      status: "verified",
+      answer: 'Balendra Shah (Balen Shah), Jhapa-5',
+      status: 'verified',
     },
     {
       id: 6,
       question:
-        "The capital city of US was shifted to Washington DC in 1800. What was its capital from 1790 to 1800?",
-      answer: "Philadelphia",
-      status: "verified",
+        'The capital city of US was shifted to Washington DC in 1800. What was its capital from 1790 to 1800?',
+      answer: 'Philadelphia',
+      status: 'verified',
     },
     {
       id: 7,
-      question: "Where is the main settlement of Raji people in Nepal?",
-      writtenAnswer: "Dang",
-      answer: "Surkhet and Kailali (also Bardiya)",
-      status: "updated",
-      note: "Main Raji settlements in Nepal are concentrated in Surkhet and Kailali (with notable presence in Bardiya).",
+      question: 'Where is the main settlement of Raji people in Nepal?',
+      writtenAnswer: 'Dang',
+      answer: 'Surkhet and Kailali (also Bardiya)',
+      status: 'updated',
+      note: 'Main Raji settlements in Nepal are concentrated in Surkhet and Kailali (with notable presence in Bardiya).',
     },
     {
       id: 8,
-      question: "Whose son was Jayasthiti Malla?",
-      writtenAnswer: "Ashok Malla",
-      answer: "Debated / obscure (some scholars link him to an obscure figure named Ashoka Malla)",
-      status: "reviewed",
-      note: "Some scholarly sources mention an obscure Ashoka Malla, while his exact parentage remains historically debated/unclear.",
+      question: 'Whose son was Jayasthiti Malla?',
+      writtenAnswer: 'Ashok Malla',
+      answer: 'Debated / obscure (some scholars link him to an obscure figure named Ashoka Malla)',
+      status: 'reviewed',
+      note: 'Some scholarly sources mention an obscure Ashoka Malla, while his exact parentage remains historically debated/unclear.',
     },
     {
       id: 9,
-      question: "What is height of Manaslu?",
-      answer: "8,163 m",
-      status: "verified",
+      question: 'What is height of Manaslu?',
+      answer: '8,163 m',
+      status: 'verified',
     },
     {
       id: 10,
-      question: "Which country is known as land of golden fleece?",
-      answer: "Australia",
-      status: "verified",
+      question: 'Which country is known as land of golden fleece?',
+      answer: 'Australia',
+      status: 'verified',
     },
   ],
-  'Rapid fire': [
-    {
-      id: 1,
-      question: 'What does "CPR" stand for in emergency medical response?',
-      answer: 'Cardiopulmonary Resuscitation',
-    },
-    {
-      id: 2,
-      question: 'Which vitamin is primarily produced when human skin is exposed to sunlight?',
-      answer: 'Vitamin D',
-    },
-    {
-      id: 3,
-      question: 'What is the normal resting human heart rate range for adults?',
-      answer: '60 to 100 beats per minute',
-    },
-    {
-      id: 4,
-      question: 'What should you apply to a minor thermal burn first: ice or cool running water?',
-      answer: 'Cool running water',
-      explanation: 'Ice can cause further tissue damage to burned skin.',
-    },
-  ],
+  'Rapid fire': {
+    'Set 1': [
+      {
+        id: 1,
+        question: 'Who invented Artificial heart?',
+        answer: 'Paul Winchell',
+      },
+      {
+        id: 2,
+        question: 'What is currency of Myanmar called?',
+        answer: 'Kyat',
+      },
+      {
+        id: 3,
+        question: 'What is national game of Canada?',
+        answer: 'Ice Hockey / Lacrosse',
+      },
+      {
+        id: 4,
+        question: 'Which country is known as hermit kingdom?',
+        answer: 'Korea',
+      },
+    ],
+    'Set 2': [
+      {
+        id: 1,
+        question: 'Who invented Kirk Bicycle (with pedal)?',
+        answer: 'Kirkpatrick Macmillan',
+      },
+      {
+        id: 2,
+        question: 'What is currency of Luxembourg called?',
+        answer: 'Euro',
+      },
+      {
+        id: 3,
+        question: 'What is national game of Switzerland?',
+        answer: 'Shooting',
+      },
+      {
+        id: 4,
+        question: 'Which country is known as holy land?',
+        answer: 'Jerusalem',
+      },
+    ],
+   'Set 3': [
+      {
+        id: 1,
+        question: 'Who invented Dynamite?',
+        answer: 'Alfred Nobel',
+      },
+      {
+        id: 2,
+        question: 'What is currency of Greece called?',
+        answer: 'Euro',
+      },
+      {
+        id: 3,
+        question: 'What is national game of Russia?',
+        answer: 'Bandy',
+      },
+      {
+        id: 4,
+        question: 'Which city is known as windy city?',
+        answer: 'Chicago',
+      },
+    ],
+    'Set 4': [
+      {
+        id: 1,
+        question: 'Who invented Hygrometer?',
+        answer: 'J. F. Daniell',
+      },
+      {
+        id: 2,
+        question: 'What is currency of Romania called?',
+        answer: 'Leu',
+      },
+      {
+        id: 3,
+        question: 'What is national game of Iran?',
+        answer: 'Wrestling',
+      },
+      {
+        id: 4,
+        question: 'Which country is known as land of dwarf?',
+        answer: 'Netherlands',
+      },
+    ],
+    'Set 5': [
+      {
+        id: 1,
+        question: 'Who invented Telegraph?',
+        answer: 'Samuel Morse',
+      },
+      {
+        id: 2,
+        question: 'What is currency of Russia called?',
+        answer: 'Ruble',
+      },
+      {
+        id: 3,
+        question: 'What is national game of Japan?',
+        answer: 'Sumo wrestling',
+      },
+      {
+        id: 4,
+        question: 'Which is the city of everlasting spring?',
+        answer: 'Quito',
+      },
+    ],
+    'Set 6': [
+      {
+        id: 1,
+        question: 'Who invented telescope?',
+        answer: 'Hans Lippershey',
+      },
+      {
+        id: 2,
+        question: 'What is currency of Argentina called?',
+        answer: 'Peso',
+      },
+      {
+        id: 3,
+        question: 'What is national game of Indonesia?',
+        answer: 'Badminton',
+      },
+      {
+        id: 4,
+        question: 'Which city is known as city of skyscrapers?',
+        answer: 'New York',
+      },
+    ],
+  },
+ 
   'Acting/mimicry': [
     {
       id: 1,
-      question: 'Which organization awards the Nobel Peace Prize?',
-      answer: 'The Norwegian Nobel Committee',
+      question: 'Act out or mimic the personality / scene shown in this image!',
+      imageUrl: '/image/ronaldo.png',
+      audioUrl: '',
+      videoUrl: '',
+    
     },
     {
       id: 2,
-      question: 'Which country is the largest producer of coffee in the world?',
-      answer: 'Brazil',
+      question: 'Mimic of Given image',
+      imageUrl: '/image/trump.png',
+      audioUrl: '',
+      videoUrl: '',
+     
     },
     {
       id: 3,
-      question: 'What currency is used across most member countries of the Eurozone?',
-      answer: 'The Euro (€)',
+      question: 'Mimic of given image',
+      imageUrl: '/image/khan.png',
+      audioUrl: '',
+      videoUrl: '',
+    
     },
     {
       id: 4,
-      question: 'Which ocean is the deepest on Earth?',
-      answer: 'The Pacific Ocean',
+      question: 'Act out or mimic the personality / scene shown in this image!',
+      imageUrl: '/image/dhoni.png',
+      audioUrl: '',
+      videoUrl: '',
+    
+    },
+       {
+      id: 5,
+      question: 'Act out or mimic the personality / scene shown in this image!',
+      imageUrl: '/image/rajesh.png',
+      audioUrl: '',
+      videoUrl: '',
+    
+    },
+       {
+      id: 6,
+      question: 'Act out or mimic the personality / scene shown in this image!',
+      imageUrl: '/image/harka.png',
+      audioUrl: '',
+      videoUrl: '',
+    
+    },
+
+       {
+      id: 7,
+      question: 'Act out or mimic the personality / scene shown in this image!',
+      imageUrl: '/image/ambita.png',
+      audioUrl: '',
+      videoUrl: '',
+    
+    },
+     {
+      id: 8,
+      question: 'Act out or mimic the personality / scene shown in this image!',
+      imageUrl: '/image/lal.png',
+      audioUrl: '',
+      videoUrl: '',
+    
+    },
+     {
+      id: 9,
+      question: 'Act out or mimic the personality / scene shown in this image!',
+      imageUrl: '/image/balen.png',
+      audioUrl: '',
+      videoUrl: '',
+    
+    },
+     {
+      id: 10,
+      question: 'Act out or mimic the personality / scene shown in this image!',
+      imageUrl: '/image/messi.png',
+      audioUrl: '',
+      videoUrl: '',
+    
     },
   ],
   Riddle: [
@@ -893,6 +1095,7 @@ export default function QuizArenaPage() {
   const categories = Object.keys(QUIZ_DATA);
 
   const [selectedCategory, setSelectedCategory] = useState(categories[0]);
+  const [selectedRapidSet, setSelectedRapidSet] = useState(null);
   const [activeQuestion, setActiveQuestion] = useState(null);
   const [showAnswer, setShowAnswer] = useState(false);
 
@@ -901,18 +1104,31 @@ export default function QuizArenaPage() {
   const [isWagerConfirmed, setIsWagerConfirmed] = useState(false);
   const [lastWagerDelta, setLastWagerDelta] = useState(null);
 
-  // Track completed questions: { "Sports-1": "correct" | "incorrect" }
+  // Track completed questions
   const [completedMap, setCompletedMap] = useState({});
 
   // Big Result Pop-Up State: null | 'correct' | 'incorrect'
   const [resultPopup, setResultPopup] = useState(null);
 
   const isGamblingCategory = selectedCategory === 'Gambling';
+  const isRapidFireCategory = selectedCategory === 'Rapid fire';
+  const rapidFireSets = isRapidFireCategory ? Object.keys(QUIZ_DATA['Rapid fire']) : [];
   const activeTier = WAGER_TIERS.find((t) => t.id === selectedWager) || null;
-  const currentQuestions = QUIZ_DATA[selectedCategory] || [];
+
+  const currentQuestions = isRapidFireCategory
+    ? selectedRapidSet
+      ? QUIZ_DATA['Rapid fire'][selectedRapidSet] || []
+      : []
+    : QUIZ_DATA[selectedCategory] || [];
+
+  const getQuestionKey = (qId) =>
+    isRapidFireCategory && selectedRapidSet
+      ? `${selectedCategory}-${selectedRapidSet}-${qId}`
+      : `${selectedCategory}-${qId}`;
 
   const handleSelectCategory = (cat) => {
     setSelectedCategory(cat);
+    setSelectedRapidSet(null);
     setSelectedWager(null);
     setIsWagerConfirmed(false);
   };
@@ -924,7 +1140,6 @@ export default function QuizArenaPage() {
     setLastWagerDelta(null);
 
     if (selectedCategory === 'Gambling') {
-      // Ask candidate/host to select DIAMOND / GOLD / SILVER before showing the question
       setSelectedWager(null);
       setIsWagerConfirmed(false);
     } else {
@@ -952,7 +1167,7 @@ export default function QuizArenaPage() {
 
   const handleMarkResult = (status) => {
     if (!activeQuestion) return;
-    const key = `${selectedCategory}-${activeQuestion.id}`;
+    const key = getQuestionKey(activeQuestion.id);
     setCompletedMap((prev) => ({
       ...prev,
       [key]: status,
@@ -984,6 +1199,7 @@ export default function QuizArenaPage() {
     setCompletedMap({});
     setActiveQuestion(null);
     setResultPopup(null);
+    setSelectedRapidSet(null);
     setSelectedWager(null);
     setIsWagerConfirmed(false);
     setLastWagerDelta(null);
@@ -1058,42 +1274,94 @@ export default function QuizArenaPage() {
           </div>
         </div>
 
-        {/* Question Numbers Grid (1, 2, 3...) */}
-        <div className="row g-4 justify-content-center">
-          {currentQuestions.map((q) => {
-            const key = `${selectedCategory}-${q.id}`;
-            const status = completedMap[key];
+        {/* RAPID FIRE: Select Set 1–6 Before Showing Question Numbers */}
+        {isRapidFireCategory && !selectedRapidSet ? (
+          <div className="my-4">
+            <div className="text-center mb-4">
+              <span
+                className="text-uppercase small fw-bold text-warning"
+                style={{ letterSpacing: '2px' }}
+              >
+                Rapid Fire Round • Step 1
+              </span>
+              <h3 className="text-white fw-bold mt-1">Select Team Set (Set 1 – Set 6)</h3>
+            </div>
 
-            return (
-              <div key={q.id} className="col-6 col-sm-4 col-md-3 col-lg-2">
+            <div className="row g-4 justify-content-center">
+              {rapidFireSets.map((setName, idx) => (
+                <div key={setName} className="col-6 col-sm-4 col-md-4 col-lg-2">
+                  <button
+                    type="button"
+                    onClick={() => setSelectedRapidSet(setName)}
+                    className={styles.numberTile}
+                  >
+                    <span className={styles.tileCategoryLabel}>TEAM SET</span>
+                    <span className={styles.tileNumber}>{idx + 1}</span>
+                    <span className={styles.tileStatus}>{setName.toUpperCase()}</span>
+                  </button>
+                </div>
+              ))}
+            </div>
+          </div>
+        ) : (
+          <>
+            {isRapidFireCategory && selectedRapidSet && (
+              <div className="d-flex justify-content-center align-items-center gap-3 mb-4">
+                <span className="badge bg-danger px-3 py-2 fs-6">
+                  Rapid Fire • {selectedRapidSet}
+                </span>
                 <button
-                  onClick={() => handleOpenQuestion(q)}
-                  className={`${styles.numberTile} ${
-                    status === 'correct'
-                      ? styles.tileCorrect
-                      : status === 'incorrect'
-                      ? styles.tileIncorrect
-                      : ''
-                  }`}
+                  type="button"
+                  onClick={() => setSelectedRapidSet(null)}
+                  className="btn btn-sm btn-outline-light fw-semibold"
                 >
-                  <span className={styles.tileCategoryLabel}>{selectedCategory}</span>
-                  <span className={styles.tileNumber}>{q.id}</span>
-                  <span className={styles.tileStatus}>
-                    {status === 'correct'
-                      ? '✓ CORRECT'
-                      : status === 'incorrect'
-                      ? '✕ INCORRECT'
-                      : 'HIDDEN QUESTION'}
-                  </span>
+                  ← Change Set
                 </button>
               </div>
-            );
-          })}
-        </div>
+            )}
+
+            {/* Question Numbers Grid (1, 2, 3...) */}
+            <div className="row g-4 justify-content-center">
+              {currentQuestions.map((q) => {
+                const key = getQuestionKey(q.id);
+                const status = completedMap[key];
+
+                return (
+                  <div key={q.id} className="col-6 col-sm-4 col-md-3 col-lg-2">
+                    <button
+                      onClick={() => handleOpenQuestion(q)}
+                      className={`${styles.numberTile} ${
+                        status === 'correct'
+                          ? styles.tileCorrect
+                          : status === 'incorrect'
+                          ? styles.tileIncorrect
+                          : ''
+                      }`}
+                    >
+                      <span className={styles.tileCategoryLabel}>
+                        {isRapidFireCategory && selectedRapidSet
+                          ? selectedRapidSet
+                          : selectedCategory}
+                      </span>
+                      <span className={styles.tileNumber}>{q.id}</span>
+                      <span className={styles.tileStatus}>
+                        {status === 'correct'
+                          ? '✓ CORRECT'
+                          : status === 'incorrect'
+                          ? '✕ INCORRECT'
+                          : 'HIDDEN QUESTION'}
+                      </span>
+                    </button>
+                  </div>
+                );
+              })}
+            </div>
+          </>
+        )}
       </main>
 
       {/* =========================================================
-1. BIG QUESTION POP-UP MODAL (NO OPTIONS - DIRECT Q&A)
+          1. BIG QUESTION POP-UP MODAL (NO OPTIONS - DIRECT Q&A)
          ========================================================= */}
       {activeQuestion && !resultPopup && (
         <div className={styles.modalBackdrop}>
@@ -1101,7 +1369,11 @@ export default function QuizArenaPage() {
             {/* Modal Top Bar */}
             <div className="d-flex justify-content-between align-items-center pb-3 mb-4 border-bottom border-danger border-opacity-25">
               <div className="d-flex align-items-center gap-2 flex-wrap">
-                <span className={styles.modalBadge}>{selectedCategory}</span>
+                <span className={styles.modalBadge}>
+                  {isRapidFireCategory && selectedRapidSet
+                    ? `${selectedCategory} • ${selectedRapidSet}`
+                    : selectedCategory}
+                </span>
                 <span className="text-white fw-bold fs-4">Question #{activeQuestion.id}</span>
                 {isGamblingCategory && isWagerConfirmed && activeTier && (
                   <span
@@ -1212,77 +1484,93 @@ export default function QuizArenaPage() {
             ) : (
               <>
                 {/* BIG TIMER FOR ALL CATEGORIES */}
-                <QuestionTimer key={`${selectedCategory}-${activeQuestion.id}-${selectedWager || 'std'}`} />
+                <QuestionTimer
+                  key={`${selectedCategory}-${selectedRapidSet || 'main'}-${activeQuestion.id}-${
+                    selectedWager || 'std'
+                  }`}
+                />
 
                 {/* BIG QUESTION DISPLAY AREA FOR ALL CATEGORIES */}
-                {/* BIG QUESTION DISPLAY AREA FOR ALL CATEGORIES */}
-<div className="py-3 text-center">
-  <span
-    className="text-uppercase fw-bold d-block mb-2"
-    style={{ letterSpacing: '2.2px', fontSize: '0.9rem', color: '#f87171' }}
-  >
-    Question for Candidate
-  </span>
+                <div className="py-3 text-center">
+                  <span
+                    className="text-uppercase fw-bold d-block mb-2"
+                    style={{ letterSpacing: '2.2px', fontSize: '0.9rem', color: '#f87171' }}
+                  >
+                    Question for Candidate
+                  </span>
 
-  {/* 1. Photo clue (renders only if imageUrl is set) */}
-  {activeQuestion.imageUrl && (
-    <div className="my-3 mx-auto" style={{ maxWidth: '620px' }}>
-      <img
-        key={activeQuestion.imageUrl}
-        src={activeQuestion.imageUrl}
-        alt={`Question ${activeQuestion.id} clue`}
-        className="img-fluid rounded-4 border border-light border-opacity-25 shadow"
-        style={{ maxHeight: '360px', objectFit: 'contain' }}
-      />
-    </div>
-  )}
+                  {/* 1. Photo clue (renders only if imageUrl is set) */}
+                  {activeQuestion.imageUrl && (
+                    <div className="my-3 mx-auto" style={{ maxWidth: '620px' }}>
+                      <img
+                        key={activeQuestion.imageUrl}
+                        src={activeQuestion.imageUrl}
+                        alt={`Question ${activeQuestion.id} clue`}
+                        className="img-fluid rounded-4 border border-light border-opacity-25 shadow"
+                        style={{ maxHeight: '360px', objectFit: 'contain' }}
+                      />
+                    </div>
+                  )}
 
-  {/* 2. Audio clue (optional) */}
-  {activeQuestion.audioUrl && (
-    <div className="my-3 p-3 rounded-4 mx-auto" style={{ maxWidth: '560px', background: 'rgba(15, 23, 42, 0.85)' }}>
-      <audio key={activeQuestion.audioUrl} controls preload="metadata" className="w-100">
-        <source src={activeQuestion.audioUrl} />
-      </audio>
-    </div>
-  )}
+                  {/* 2. Audio clue (optional) */}
+                  {activeQuestion.audioUrl && (
+                    <div
+                      className="my-3 p-3 rounded-4 mx-auto"
+                      style={{ maxWidth: '560px', background: 'rgba(15, 23, 42, 0.85)' }}
+                    >
+                      <audio
+                        key={activeQuestion.audioUrl}
+                        controls
+                        preload="metadata"
+                        className="w-100"
+                      >
+                        <source src={activeQuestion.audioUrl} />
+                      </audio>
+                    </div>
+                  )}
 
-  {/* 3. Video clue (optional) */}
-  {activeQuestion.videoUrl && (
-    <div className="my-3 mx-auto" style={{ maxWidth: '640px' }}>
-      <video key={activeQuestion.videoUrl} controls preload="metadata" className="w-100 rounded-4">
-        <source src={activeQuestion.videoUrl} />
-      </video>
-    </div>
-  )}
+                  {/* 3. Video clue (optional) */}
+                  {activeQuestion.videoUrl && (
+                    <div className="my-3 mx-auto" style={{ maxWidth: '640px' }}>
+                      <video
+                        key={activeQuestion.videoUrl}
+                        controls
+                        preload="metadata"
+                        className="w-100 rounded-4"
+                      >
+                        <source src={activeQuestion.videoUrl} />
+                      </video>
+                    </div>
+                  )}
 
-  {/* 4. Question text */}
-  <h2
-    className={`${styles.bigQuestionText} fw-bold text-white`}
-    style={{
-      fontSize: 'clamp(1.75rem, 4vw, 3.1rem)',
-      lineHeight: 1.28,
-    }}
-  >
-    {activeQuestion.question}
-  </h2>
+                  {/* 4. Question text */}
+                  <h2
+                    className={`${styles.bigQuestionText} fw-bold text-white`}
+                    style={{
+                      fontSize: 'clamp(1.75rem, 4vw, 3.1rem)',
+                      lineHeight: 1.28,
+                    }}
+                  >
+                    {activeQuestion.question}
+                  </h2>
 
-  {/* 5. Revealed Answer / Waiting prompt */}
-  {showAnswer ? (
-    <div className={styles.answerRevealBox}>
-      <div className="small text-uppercase fw-bold text-success mb-1">
-        ✓ Official Correct Answer
-      </div>
-      <div className="display-6 fw-bold text-white">{activeQuestion.answer}</div>
-      {activeQuestion.explanation && (
-        <p className="text-light opacity-75 mb-0 mt-2">{activeQuestion.explanation}</p>
-      )}
-    </div>
-  ) : (
-    <div className={styles.waitingPrompt}>
-      GIVE ANSWER WITHIN 30 SECOND
-    </div>
-  )}
-</div>
+                  {/* 5. Revealed Answer / Waiting prompt */}
+                  {showAnswer ? (
+                    <div className={styles.answerRevealBox}>
+                      <div className="small text-uppercase fw-bold text-success mb-1">
+                        ✓ Official Correct Answer
+                      </div>
+                      <div className="display-6 fw-bold text-white">{activeQuestion.answer}</div>
+                      {activeQuestion.explanation && (
+                        <p className="text-light opacity-75 mb-0 mt-2">
+                          {activeQuestion.explanation}
+                        </p>
+                      )}
+                    </div>
+                  ) : (
+                    <div className={styles.waitingPrompt}>GIVE ANSWER WITHIN 30 SECOND</div>
+                  )}
+                </div>
 
                 {/* Host Action Controls Footer */}
                 <div className="mt-4 pt-4 border-top border-danger border-opacity-25 d-flex flex-wrap justify-content-between align-items-center gap-3">
@@ -1315,7 +1603,7 @@ export default function QuizArenaPage() {
       )}
 
       {/* =========================================================
-2. BIG RESULT CELEBRATION / INCORRECT POP-UP MODAL
+          2. BIG RESULT CELEBRATION / INCORRECT POP-UP MODAL
          ========================================================= */}
       {resultPopup && (
         <div className={styles.modalBackdrop}>
@@ -1343,7 +1631,11 @@ export default function QuizArenaPage() {
                   </div>
                 )}
                 <p className="text-light opacity-75 mt-3 mb-4 fs-5">
-                  Well played! {selectedCategory} — Question #{activeQuestion?.id} completed.
+                  Well played!{' '}
+                  {isRapidFireCategory && selectedRapidSet
+                    ? `${selectedCategory} (${selectedRapidSet})`
+                    : selectedCategory}{' '}
+                  — Question #{activeQuestion?.id} completed.
                 </p>
               </>
             ) : (
