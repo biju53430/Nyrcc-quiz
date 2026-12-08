@@ -179,7 +179,7 @@ function QuestionTimer() {
 
 // Question & Answer Bank
 const QUIZ_DATA = {
-  Redcross: [
+  'Blood Related': [
    {
       id: 1,
       question: 'What happens when incompatible blood group is given to one person?',

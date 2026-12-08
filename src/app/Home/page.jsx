@@ -23,7 +23,7 @@ export default function QuizHomePage() {
   },
   {
     num: "03",
-    title: "Red Cross",
+    title: "Blood Related",
     desc: "Questions on Red Cross principles, history, humanitarian missions, and emblem rules.",
     logo: "https://commons.wikimedia.org/wiki/File:Flag_of_the_Red_Cross.svg", //
   },
@@ -53,7 +53,7 @@ export default function QuizHomePage() {
   },
   {
     num: "08",
-    title: "Facts (GK)",
+    title: "IQ & Maths",
     desc: "General knowledge trivia, famous firsts, records, and mind-bending facts.",
     logo: "https://commons.wikimedia.org/wiki/File:Light_Bulb_Icon.svg", //
   },
@@ -87,7 +87,12 @@ export default function QuizHomePage() {
     desc: "Act out or mimic clues, characters, or scenarios without speaking so teammates can guess.",
     logo: "https://commons.wikimedia.org/wiki/File:Theatre_Masks_SVG.svg", //
   },
-  
+   {
+    num: "14",
+    title: "Riddle",
+    desc: "puzzling question, statement, or verse phrased cleverly or metaphorically so that the answer requires lateral thinking, wordplay, or observation rather than literal reading.",
+    logo: "https://commons.wikimedia.org/wiki/File:Theatre_Masks_SVG.svg", //
+  },
 ];
 
   return (
